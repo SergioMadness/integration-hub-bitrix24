@@ -6,6 +6,7 @@ namespace professionalweb\IntegrationHub\Bitrix24\Services;
 
 use Exception;
 use Illuminate\Support\Arr;
+use Illuminate\Support\Str;
 use Illuminate\Support\Facades\Cache;
 use Bitrix24\Exceptions\Bitrix24Exception;
 use Bitrix24\Exceptions\Bitrix24IoException;
@@ -701,7 +702,7 @@ class Bitrix24Service implements IBitrix24Service
     public function setSettings(array $settings): IBitrix24Service
     {
         foreach ($settings as $key => $value) {
-            $methodName = 'set' . camel_case($key);
+            $methodName = 'set' . Str::camel($key);
             if (method_exists($this, $methodName)) {
                 $this->$methodName($value);
             }

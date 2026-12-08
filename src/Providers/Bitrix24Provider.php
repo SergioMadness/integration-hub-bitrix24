@@ -89,7 +89,7 @@ class Bitrix24Provider extends ServiceProvider
             $pool->register(trans('IntegrationHubBitrix24::common.get-deal'), Bitrix24GetDealSubsystem::BITRIX24_GET_DEAL, new Bitrix24GetDealOptions());
             $pool->register(trans('IntegrationHubBitrix24::common.get-invoice'), Bitrix24GetInvoiceSubsystem::BITRIX24_GET_INVOICE, new Bitrix24GetInvoiceOptions());
             $pool->register(trans('IntegrationHubBitrix24::common.get-lead'), Bitrix24GetLeadSubsystem::BITRIX24_GET_LEAD, new Bitrix24GetLeadOptions());
-            $pool->register(trans('IntegrationHubBitrix24::common.get-product'), Bitrix24GetProductSubsystem::BITRIX24_GET_CONTACT, new Bitrix24GetProductOptions());
+            $pool->register(trans('IntegrationHubBitrix24::common.get-product'), IBitrix24GetProductSubsystem::BITRIX24_GET_PRODUCT, new Bitrix24GetProductOptions());
             $pool->register(trans('IntegrationHubBitrix24::common.invoice'), Bitrix24InvoiceSubsystem::BITRIX24_INVOICE, new Bitrix24InvoiceOptions());
             $pool->register(trans('IntegrationHubBitrix24::common.is-user-online'), Bitrix24IsUserOnlineSubsystem::BITRIX24_GET_EMPLOYEE_STATUS, new Bitrix24IsUserOnlineOptions());
             $pool->register(trans('IntegrationHubBitrix24::common.lead-distribution'), Bitrix24LeadDistributionSubsystem::BITRIX24_LEAD_DISTRIBUTION, new Bitrix24LeadDistributionOptions());

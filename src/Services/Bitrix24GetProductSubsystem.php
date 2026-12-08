@@ -7,13 +7,13 @@ namespace professionalweb\IntegrationHub\Bitrix24\Services;
 use professionalweb\IntegrationHub\IntegrationHubCommon\Interfaces\EventData;
 use professionalweb\IntegrationHub\Bitrix24\Models\Bitrix24GetProductOptions;
 use professionalweb\IntegrationHub\IntegrationHubCommon\Interfaces\Models\SubsystemOptions;
-use professionalweb\IntegrationHub\Bitrix24\Interfaces\Bitrix24GetContactSubsystem as IBitrix24GetContactSubsystem;
+use professionalweb\IntegrationHub\Bitrix24\Interfaces\Bitrix24GetProductSubsystem as IBitrix24GetProductSubsystem;
 
 /**
  * Class Bitrix24GetProductSubsystem
  * @package professionalweb\IntegrationHub\Bitrix24\Services
  */
-class Bitrix24GetProductSubsystem extends Bitrix24LeadSubsystem implements IBitrix24GetContactSubsystem
+class Bitrix24GetProductSubsystem extends Bitrix24LeadSubsystem implements IBitrix24GetProductSubsystem
 {
     /**
      * Get available options
