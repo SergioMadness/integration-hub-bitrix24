@@ -93,12 +93,12 @@ class Bitrix24Service implements IBitrix24Service
 
     private array $scope = ['crm'];
 
-    private Bitrix24 $client;
+    private ?Bitrix24 $client = null;
 
     /**
      * Hook
      */
-    private string $hook;
+    private string $hook = '';
 
     private array $rawSettings = [];
 
