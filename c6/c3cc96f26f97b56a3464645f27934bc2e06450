@@ -1,0 +1,61 @@
+src/Services/Bitrix24Service.php
+  s_a952a5f8b78ff1::t_a1de1159b55a15 96,101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "0.0.71",
+  "base_commit_sha": "c6c3cc96f26f97b56a3464645f27934bc2e06450",
+  "prompts": {},
+  "sessions": {
+    "s_a952a5f8b78ff1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2646d-d0e9-7950-8b5e-b9de9acb783b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "SergioMadness <madness.sergio@gmail.com>",
+      "usage": [
+        {
+          "model": "gpt-6.2-astra",
+          "input_tokens": 175987,
+          "output_tokens": 34188,
+          "cache_read_tokens": 8168576,
+          "cache_write_5m_tokens": 0,
+          "cache_write_1h_tokens": 0,
+          "assistant_messages": 59,
+          "turns": 4,
+          "ai_wall_ms": 961692,
+          "first_ts": "2026-12-11T09:28:47.920Z",
+          "last_ts": "2026-12-11T09:56:20.062Z",
+          "session_total_output_tokens": 34188
+        }
+      ],
+      "tools": [
+        {
+          "tool": "exec",
+          "model": "gpt-6.2-astra",
+          "calls": 57,
+          "result_chars": 570147,
+          "result_input_tokens": 166571,
+          "result_cache_write_5m_tokens": 0,
+          "result_cache_write_1h_tokens": 0,
+          "call_output_tokens": 32789
+        },
+        {
+          "tool": "request_user_input_async",
+          "model": "gpt-6.2-astra",
+          "calls": 1,
+          "result_chars": 17,
+          "result_input_tokens": 72,
+          "result_cache_write_5m_tokens": 0,
+          "result_cache_write_1h_tokens": 0,
+          "call_output_tokens": 166
+        }
+      ],
+      "context_at_start_tokens": 22134,
+      "accepted_lines": 2,
+      "overridden_lines": 0
+    }
+  },
+  "install_id": "84cb1916-2123-4a4a-bdae-204439676f0a"
+}
